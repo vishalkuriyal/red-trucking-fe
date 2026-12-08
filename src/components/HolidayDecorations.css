@@ -1,0 +1,138 @@
+.holiday-decorations {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.holiday-sleigh {
+  position: absolute;
+  top: 76px;
+  left: 0;
+  width: clamp(150px, 17vw, 220px);
+  height: auto;
+  filter: drop-shadow(0 2px 4px rgb(0 0 0 / 35%));
+  animation: holiday-sleigh-flight 27s linear infinite;
+}
+
+.holiday-tree {
+  position: absolute;
+  right: clamp(12px, 2.5vw, 36px);
+  bottom: 10px;
+  width: clamp(58px, 7vw, 88px);
+  height: auto;
+  filter: drop-shadow(0 3px 8px rgb(0 0 0 / 40%));
+  transform-origin: bottom center;
+  animation: holiday-bounce 2.8s ease-in-out infinite;
+}
+
+.holiday-snowman {
+  position: absolute;
+  left: clamp(12px, 2.5vw, 36px);
+  bottom: 8px;
+  width: clamp(52px, 6vw, 76px);
+  height: auto;
+  filter: drop-shadow(0 3px 8px rgb(0 0 0 / 35%));
+  animation: holiday-bounce 3.2s ease-in-out infinite 0.4s;
+}
+
+.holiday-gifts {
+  position: absolute;
+  right: clamp(76px, 10vw, 132px);
+  bottom: 10px;
+  width: clamp(54px, 7vw, 86px);
+  height: auto;
+  filter: drop-shadow(0 3px 7px rgb(0 0 0 / 35%));
+  animation: holiday-bounce 2.6s ease-in-out infinite 0.8s;
+}
+
+.holiday-holly {
+  position: absolute;
+  top: 104px;
+  right: clamp(10px, 2vw, 28px);
+  width: clamp(58px, 8vw, 96px);
+  height: auto;
+  filter: drop-shadow(0 2px 5px rgb(0 0 0 / 35%));
+  transform-origin: top right;
+  animation: holiday-tree-sway 5.2s ease-in-out infinite;
+}
+
+.holiday-light {
+  animation: holiday-light-twinkle 1.8s ease-in-out infinite alternate;
+}
+
+.light-two {
+  animation-delay: 0.5s;
+}
+
+.light-three {
+  animation-delay: 1s;
+}
+
+.light-four {
+  animation-delay: 0.3s;
+}
+
+.light-five {
+  animation-delay: 1.3s;
+}
+
+@keyframes holiday-sleigh-flight {
+  from {
+    transform: translateX(-240px);
+  }
+
+  to {
+    transform: translateX(calc(100vw + 240px));
+  }
+}
+
+@keyframes holiday-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes holiday-light-twinkle {
+  from {
+    opacity: 0.5;
+  }
+
+  to {
+    opacity: 1;
+    filter: drop-shadow(0 0 4px currentColor);
+  }
+}
+
+@media (max-width: 640px) {
+  .holiday-sleigh {
+    top: 66px;
+    width: 145px;
+  }
+
+  .holiday-gifts {
+    right: 68px;
+    width: 48px;
+  }
+
+  .holiday-holly {
+    top: 88px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holiday-sleigh,
+  .holiday-tree,
+  .holiday-snowman,
+  .holiday-gifts,
+  .holiday-holly,
+  .holiday-light {
+    animation: none;
+  }
+}
