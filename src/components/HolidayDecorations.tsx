@@ -1,4 +1,6 @@
 import "./HolidayDecorations.css";
+import christmasTree from "../assets/images/chritsmasTree.png";
+import santa from "../assets/images/santa.png";
 
 const HolidayDecorations = () => (
   <div className="holiday-decorations" aria-hidden="true">
@@ -74,116 +76,10 @@ const HolidayDecorations = () => (
       />
     </svg>
 
-    <svg
-      className="holiday-tree"
-      viewBox="0 0 100 150"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <path
-        d="m50 6 6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2 6-12Z"
-        fill="#f1c65a"
-        stroke="#fff0bb"
-        strokeWidth="2"
-      />
-      <path
-        d="M50 24 18 70h17L12 99h25l-15 24h56L63 99h25L65 70h17L50 24Z"
-        fill="#17613f"
-        stroke="#0b3f2a"
-        strokeWidth="3"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M50 50v74"
-        stroke="#33845a"
-        strokeWidth="2"
-        strokeDasharray="3 6"
-      />
-      <path d="M45 124h10v15H45z" fill="#805233" />
-      <circle
-        className="holiday-light light-one"
-        cx="39"
-        cy="68"
-        r="3.5"
-        fill="#e84b4b"
-      />
-      <circle
-        className="holiday-light light-two"
-        cx="59"
-        cy="79"
-        r="3.5"
-        fill="#f1c65a"
-      />
-      <circle
-        className="holiday-light light-three"
-        cx="34"
-        cy="96"
-        r="3.5"
-        fill="#fff4d3"
-      />
-      <circle
-        className="holiday-light light-four"
-        cx="68"
-        cy="105"
-        r="3.5"
-        fill="#e84b4b"
-      />
-      <circle
-        className="holiday-light light-five"
-        cx="50"
-        cy="57"
-        r="3.5"
-        fill="#f1c65a"
-      />
-    </svg>
+    <img className="holiday-tree" src={christmasTree} alt="" />
+    <img className="holiday-santa" src={santa} alt="" />
 
-    <svg
-      className="holiday-snowman"
-      viewBox="0 0 80 120"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <circle
-        cx="40"
-        cy="82"
-        r="27"
-        fill="#f6f7f2"
-        stroke="#cbd7d1"
-        strokeWidth="2"
-      />
-      <circle
-        cx="40"
-        cy="43"
-        r="19"
-        fill="#f6f7f2"
-        stroke="#cbd7d1"
-        strokeWidth="2"
-      />
-      <path d="M37 45 58 50 38 53Z" fill="#e88736" />
-      <circle cx="34" cy="40" r="2" fill="#263a35" />
-      <circle cx="46" cy="40" r="2" fill="#263a35" />
-      <path d="M30 28h20l-3-15H34l-4 15Z" fill="#b51f2b" />
-      <path
-        d="M28 29h25"
-        stroke="#f1c65a"
-        strokeWidth="5"
-        strokeLinecap="round"
-      />
-      <path
-        d="M25 59c8 5 22 5 30 0l-2 10c-8 5-18 5-26 0l-2-10Z"
-        fill="#17613f"
-      />
-      <path d="M27 64h25" stroke="#f1c65a" strokeWidth="2" />
-      <circle cx="40" cy="79" r="2" fill="#527365" />
-      <circle cx="40" cy="89" r="2" fill="#527365" />
-      <circle cx="40" cy="99" r="2" fill="#527365" />
-      <path
-        d="m15 72-9-8m9 8-11 4m61-5 10-9m-10 9 11 4"
-        stroke="#805233"
-        strokeWidth="3"
-        strokeLinecap="round"
-      />
-    </svg>
-
-    <svg
+    {/* <svg
       className="holiday-gifts"
       viewBox="0 0 100 72"
       xmlns="http://www.w3.org/2000/svg"
@@ -223,7 +119,7 @@ const HolidayDecorations = () => (
         strokeWidth="3"
         strokeLinecap="round"
       />
-    </svg>
+    </svg> */}
 
     {/* <svg
       className="holiday-holly"

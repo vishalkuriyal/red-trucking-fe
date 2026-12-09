@@ -24,17 +24,17 @@
   height: auto;
   filter: drop-shadow(0 3px 8px rgb(0 0 0 / 40%));
   transform-origin: bottom center;
-  animation: holiday-bounce 2.8s ease-in-out infinite;
+  animation: holiday-bounce 2s ease-in-out infinite;
 }
 
-.holiday-snowman {
+.holiday-santa {
   position: absolute;
   left: clamp(12px, 2.5vw, 36px);
   bottom: 8px;
   width: clamp(52px, 6vw, 76px);
   height: auto;
   filter: drop-shadow(0 3px 8px rgb(0 0 0 / 35%));
-  animation: holiday-bounce 3.2s ease-in-out infinite 0.4s;
+  animation: holiday-bounce 2.2s ease-in-out infinite 0.35s;
 }
 
 .holiday-gifts {
@@ -44,7 +44,7 @@
   width: clamp(54px, 7vw, 86px);
   height: auto;
   filter: drop-shadow(0 3px 7px rgb(0 0 0 / 35%));
-  animation: holiday-bounce 2.6s ease-in-out infinite 0.8s;
+  animation: holiday-bounce 1.8s ease-in-out infinite 0.7s;
 }
 
 .holiday-holly {
@@ -90,12 +90,17 @@
 
 @keyframes holiday-bounce {
   0%,
+  55%,
   100% {
     transform: translateY(0);
   }
 
-  50% {
-    transform: translateY(-8px);
+  33% {
+    transform: translateY(-30px);
+  }
+
+  70% {
+    transform: translateY(-15px);
   }
 }
 
@@ -129,7 +134,7 @@
 @media (prefers-reduced-motion: reduce) {
   .holiday-sleigh,
   .holiday-tree,
-  .holiday-snowman,
+  .holiday-santa,
   .holiday-gifts,
   .holiday-holly,
   .holiday-light {
