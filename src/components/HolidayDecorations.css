@@ -13,7 +13,10 @@
   width: clamp(150px, 17vw, 220px);
   height: auto;
   filter: drop-shadow(0 2px 4px rgb(0 0 0 / 35%));
+  transform: scaleX(-1);
+  transform-origin: center;
   animation: holiday-sleigh-flight 27s linear infinite;
+  z-index: 10000;
 }
 
 .holiday-tree {
@@ -80,11 +83,11 @@
 
 @keyframes holiday-sleigh-flight {
   from {
-    transform: translateX(-240px);
+    transform: translateX(-240px) scaleX(-1);
   }
 
   to {
-    transform: translateX(calc(100vw + 240px));
+    transform: translateX(calc(100vw + 240px)) scaleX(-1);
   }
 }
 
